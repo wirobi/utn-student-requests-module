@@ -223,5 +223,5 @@ The technical and AI decision diary required by the course is kept at [`Diario_d
 
 ## Authors
 
-- [WGuillenDev](https://github.com/WGuillenDev)
+- [wirobi](https://github.com/wirobi)
 - [maykel0](https://github.com/maykel0)
